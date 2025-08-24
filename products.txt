@@ -1,0 +1,16 @@
+P002, Bluetooth Speaker, 2499.0, 12
+P004, Webcam 1080p, 1899.0, 0
+P005, Wireless Earbuds, 2999.0, 35
+P006, Mechanical Keyboard, 3999.0, 27
+P008, LED Desk Lamp, 999.0, 1
+P009, Ergonomic Mouse, 1799.0, 32
+P010, Portable SSD 512GB, 5299.0, 0
+P011, WiFi Router Dual Band, 2899.0, 0
+P012, Headset with Mic, 2299.0, 21
+P013, USB Desk Fan, 499.0, 12
+P014, Mouse Pad XL, 399.0, 0
+P007, Graphic Tablet, 5599.0, 0
+P003, Xternal Hard DRive, 3599.0, 0
+P016, mic, 2000.0, 0
+P015, mic, 2000.0, 0
+P001, Phone Holder, 200.0, 0

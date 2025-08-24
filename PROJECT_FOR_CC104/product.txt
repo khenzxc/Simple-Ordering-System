@@ -1,0 +1,10 @@
+P001,Mouse,300.0,47
+P002,Keyboard,500.0,40
+P003,Monitor,3000.0,0
+P004,Headset,1500.0,25
+P005,Graphics Card,15000.0,10
+P006,Processor,12000.0,15
+P007,RAM,2500.0,30
+P008,SSD,4000.0,20
+P009,Power Supply,3500.0,12
+P010,Motherboard,8000.0,18

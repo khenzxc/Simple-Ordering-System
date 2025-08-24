@@ -1,0 +1,7 @@
+Date,Customer Name,Product Name,Quantity,Price,Subtotal,Payment Method,Shipping Status
+2025-05-19 17:11:11,jerrymae,d,2,2.00,4.00,GCash,Delivered
+2025-05-17 20:34:19,kheno,USB Desk Fan,2,499.00,998.00,Cash on Delivery,Delivered
+2025-05-17 20:34:49,kheno,Webcam 1080p,1,1899.00,1899.00,GCash,Delivered
+2025-05-17 20:35:48,khent,Headset with Mic,2,2299.00,4598.00,GCash,Delivered
+2025-05-17 22:49:36,khentt,Wireless Earbuds,2,2999.00,5998.00,GCash,Delivered
+2025-05-19 13:20:34,khennn,Mechanical Keyboard,2,3999.00,7998.00,GCash,Delivered
